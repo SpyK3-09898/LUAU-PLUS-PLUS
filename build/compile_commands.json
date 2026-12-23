@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Dev/Luau++/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Luau++.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\Luau++.dir\\source\\main.cpp.obj -c C:\\Dev\\Luau++\\source\\main.cpp",
+  "file": "C:/Dev/Luau++/source/main.cpp",
+  "output": "CMakeFiles/Luau++.dir/source/main.cpp.obj"
+}
+]

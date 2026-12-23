@@ -1,0 +1,70 @@
+
+target ServerScriptService.PlayerManager
+
+const STARTING_COINS = 100
+
+enum PlayerStatus
+	ACTIVE "Active"
+	INACTIVE "Inactive"
+end
+
+structure PlayerData
+
+	function main(Player)
+		self.Name = Player.Name
+		self.UserId = Player.UserId
+		self.Coins = STARTING_COINS
+	end
+
+	function AddCoins(Amount)
+		self.Coins += Amount
+	end
+
+	function RemoveCoins(Amount)
+		self.Coins -= Amount
+	end
+end
+
+class PlayerManager
+
+	let Players = {}
+
+	constructor:
+	function main()
+		game.Players.PlayerAdded:Connect(function(Player)
+			self.AddPlayer(Player)
+		end)
+
+		game.Players.PlayerRemoving:Connect(function(Player)
+			self.RemovePlayer(Player)
+		end)
+	end
+
+	destructor:
+	function main()
+		print("PlayerManager destroyed")
+	end
+
+	function AddPlayer(Player)
+		let Data = new PlayerData(Player)
+
+		self.Players[Player.UserId] = Data
+
+		print(Player.Name .. " joined the game!")
+	end
+
+	function RemovePlayer(Player)
+		let Data = self.Players[Player.UserId]
+
+		if Data then
+			delete Data
+			self.Players[Player.UserId] = nil
+		end
+	end
+
+	function GetPlayer(Player)
+		return self.Players[Player.UserId]
+	end
+end
+
+let Manager = new PlayerManager
