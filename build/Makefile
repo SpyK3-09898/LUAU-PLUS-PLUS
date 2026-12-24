@@ -129,6 +129,43 @@ Luau++/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Luau++.dir\build.make CMakeFiles/Luau++.dir/build
 .PHONY : Luau++/fast
 
+#=============================================================================
+# Target rules for targets named ixwebsocket
+
+# Build rule for target.
+ixwebsocket: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 ixwebsocket
+.PHONY : ixwebsocket
+
+# fast build rule for target.
+ixwebsocket/fast:
+	$(MAKE) $(MAKESILENT) -f _deps\ixwebsocket-build\CMakeFiles\ixwebsocket.dir\build.make _deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/build
+.PHONY : ixwebsocket/fast
+
+source/local-host.obj: source/local-host.cpp.obj
+.PHONY : source/local-host.obj
+
+# target to build an object file
+source/local-host.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Luau++.dir\build.make CMakeFiles/Luau++.dir/source/local-host.cpp.obj
+.PHONY : source/local-host.cpp.obj
+
+source/local-host.i: source/local-host.cpp.i
+.PHONY : source/local-host.i
+
+# target to preprocess a source file
+source/local-host.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Luau++.dir\build.make CMakeFiles/Luau++.dir/source/local-host.cpp.i
+.PHONY : source/local-host.cpp.i
+
+source/local-host.s: source/local-host.cpp.s
+.PHONY : source/local-host.s
+
+# target to generate assembly for a file
+source/local-host.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Luau++.dir\build.make CMakeFiles/Luau++.dir/source/local-host.cpp.s
+.PHONY : source/local-host.cpp.s
+
 source/main.obj: source/main.cpp.obj
 .PHONY : source/main.obj
 
@@ -162,6 +199,10 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... Luau++
+	@echo ... ixwebsocket
+	@echo ... source/local-host.obj
+	@echo ... source/local-host.i
+	@echo ... source/local-host.s
 	@echo ... source/main.obj
 	@echo ... source/main.i
 	@echo ... source/main.s

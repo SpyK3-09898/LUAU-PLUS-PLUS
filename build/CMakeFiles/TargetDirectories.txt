@@ -1,3 +1,6 @@
 C:/Dev/Luau++/build/CMakeFiles/Luau++.dir
 C:/Dev/Luau++/build/CMakeFiles/edit_cache.dir
 C:/Dev/Luau++/build/CMakeFiles/rebuild_cache.dir
+C:/Dev/Luau++/build/_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir
+C:/Dev/Luau++/build/_deps/ixwebsocket-build/CMakeFiles/edit_cache.dir
+C:/Dev/Luau++/build/_deps/ixwebsocket-build/CMakeFiles/rebuild_cache.dir

@@ -1,8 +1,230 @@
 [
 {
   "directory": "C:/Dev/Luau++/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Luau++.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\Luau++.dir\\source\\main.cpp.obj -c C:\\Dev\\Luau++\\source\\main.cpp",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe  -IC:\\Dev\\Luau++\\include -IC:\\Dev\\Luau++\\lib\\cpp-linenoise -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src -g -std=c++20 -o CMakeFiles\\Luau++.dir\\source\\local-host.cpp.obj -c C:\\Dev\\Luau++\\source\\local-host.cpp",
+  "file": "C:/Dev/Luau++/source/local-host.cpp",
+  "output": "CMakeFiles/Luau++.dir/source/local-host.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe  -IC:\\Dev\\Luau++\\include -IC:\\Dev\\Luau++\\lib\\cpp-linenoise -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src -g -std=c++20 -o CMakeFiles\\Luau++.dir\\source\\main.cpp.obj -c C:\\Dev\\Luau++\\source\\main.cpp",
   "file": "C:/Dev/Luau++/source/main.cpp",
   "output": "CMakeFiles/Luau++.dir/source/main.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXBench.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXBench.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXBench.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXBench.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXCancellationRequest.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXCancellationRequest.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXCancellationRequest.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXCancellationRequest.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXConnectionState.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXConnectionState.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXConnectionState.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXConnectionState.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXDNSLookup.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXDNSLookup.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXDNSLookup.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXDNSLookup.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXExponentialBackoff.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXExponentialBackoff.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXExponentialBackoff.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXExponentialBackoff.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXGetFreePort.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXGetFreePort.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXGetFreePort.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGetFreePort.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXGzipCodec.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXGzipCodec.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXGzipCodec.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXGzipCodec.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXHttp.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXHttp.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXHttp.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttp.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXHttpClient.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXHttpClient.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXHttpClient.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttpClient.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXHttpServer.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXHttpServer.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXHttpServer.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXHttpServer.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXNetSystem.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXNetSystem.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXNetSystem.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXNetSystem.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSelectInterrupt.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSelectInterrupt.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSelectInterrupt.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterrupt.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSelectInterruptFactory.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSelectInterruptFactory.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSelectInterruptFactory.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptFactory.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSelectInterruptPipe.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSelectInterruptPipe.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSelectInterruptPipe.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptPipe.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSelectInterruptEvent.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSelectInterruptEvent.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSelectInterruptEvent.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSelectInterruptEvent.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSetThreadName.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSetThreadName.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSetThreadName.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSetThreadName.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSocket.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSocket.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSocket.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocket.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSocketConnect.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSocketConnect.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSocketConnect.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketConnect.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSocketFactory.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSocketFactory.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSocketFactory.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketFactory.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSocketServer.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSocketServer.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSocketServer.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketServer.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXSocketTLSOptions.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXSocketTLSOptions.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXSocketTLSOptions.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXSocketTLSOptions.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXStrCaseCompare.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXStrCaseCompare.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXStrCaseCompare.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXStrCaseCompare.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXUdpSocket.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXUdpSocket.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXUdpSocket.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUdpSocket.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXUrlParser.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXUrlParser.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXUrlParser.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUrlParser.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXUuid.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXUuid.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXUuid.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUuid.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXUserAgent.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXUserAgent.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXUserAgent.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXUserAgent.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocket.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocket.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocket.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocket.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketCloseConstants.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketCloseConstants.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketCloseConstants.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketCloseConstants.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketHandshake.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketHandshake.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketHandshake.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHandshake.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketHttpHeaders.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketHttpHeaders.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketHttpHeaders.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketHttpHeaders.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketPerMessageDeflate.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketPerMessageDeflate.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketPerMessageDeflate.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflate.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketPerMessageDeflateCodec.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketPerMessageDeflateCodec.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketPerMessageDeflateCodec.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateCodec.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketPerMessageDeflateOptions.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketPerMessageDeflateOptions.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketPerMessageDeflateOptions.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketPerMessageDeflateOptions.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketProxyServer.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketProxyServer.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketProxyServer.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketProxyServer.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketServer.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketServer.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketServer.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketServer.cpp.obj"
+},
+{
+  "directory": "C:/Dev/Luau++/build/_deps/ixwebsocket-build",
+  "command": "C:\\msys64\\ucrt64\\bin\\clang++.exe -D_CRT_SECURE_NO_WARNINGS -IC:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src  -Wshorten-64-to-32 -g -std=c++11 -o CMakeFiles\\ixwebsocket.dir\\ixwebsocket\\IXWebSocketTransport.cpp.obj -c C:\\Dev\\Luau++\\build\\_deps\\ixwebsocket-src\\ixwebsocket\\IXWebSocketTransport.cpp",
+  "file": "C:/Dev/Luau++/build/_deps/ixwebsocket-src/ixwebsocket/IXWebSocketTransport.cpp",
+  "output": "_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir/ixwebsocket/IXWebSocketTransport.cpp.obj"
 }
 ]

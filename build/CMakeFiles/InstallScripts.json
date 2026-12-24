@@ -1,7 +1,8 @@
 {
 	"InstallScripts" : 
 	[
-		"C:/Dev/Luau++/build/cmake_install.cmake"
+		"C:/Dev/Luau++/build/cmake_install.cmake",
+		"C:/Dev/Luau++/build/_deps/ixwebsocket-build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

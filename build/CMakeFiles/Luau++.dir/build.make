@@ -71,34 +71,51 @@ include CMakeFiles/Luau++.dir/flags.make
 CMakeFiles/Luau++.dir/codegen:
 .PHONY : CMakeFiles/Luau++.dir/codegen
 
+CMakeFiles/Luau++.dir/source/local-host.cpp.obj: CMakeFiles/Luau++.dir/flags.make
+CMakeFiles/Luau++.dir/source/local-host.cpp.obj: C:/Dev/Luau++/source/local-host.cpp
+CMakeFiles/Luau++.dir/source/local-host.cpp.obj: CMakeFiles/Luau++.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Dev\Luau++\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Luau++.dir/source/local-host.cpp.obj"
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Luau++.dir/source/local-host.cpp.obj -MF CMakeFiles\Luau++.dir\source\local-host.cpp.obj.d -o CMakeFiles\Luau++.dir\source\local-host.cpp.obj -c C:\Dev\Luau++\source\local-host.cpp
+
+CMakeFiles/Luau++.dir/source/local-host.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Luau++.dir/source/local-host.cpp.i"
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Dev\Luau++\source\local-host.cpp > CMakeFiles\Luau++.dir\source\local-host.cpp.i
+
+CMakeFiles/Luau++.dir/source/local-host.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Luau++.dir/source/local-host.cpp.s"
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Dev\Luau++\source\local-host.cpp -o CMakeFiles\Luau++.dir\source\local-host.cpp.s
+
 CMakeFiles/Luau++.dir/source/main.cpp.obj: CMakeFiles/Luau++.dir/flags.make
-CMakeFiles/Luau++.dir/source/main.cpp.obj: CMakeFiles/Luau++.dir/includes_CXX.rsp
 CMakeFiles/Luau++.dir/source/main.cpp.obj: C:/Dev/Luau++/source/main.cpp
 CMakeFiles/Luau++.dir/source/main.cpp.obj: CMakeFiles/Luau++.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Dev\Luau++\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Luau++.dir/source/main.cpp.obj"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Luau++.dir/source/main.cpp.obj -MF CMakeFiles\Luau++.dir\source\main.cpp.obj.d -o CMakeFiles\Luau++.dir\source\main.cpp.obj -c C:\Dev\Luau++\source\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Dev\Luau++\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Luau++.dir/source/main.cpp.obj"
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Luau++.dir/source/main.cpp.obj -MF CMakeFiles\Luau++.dir\source\main.cpp.obj.d -o CMakeFiles\Luau++.dir\source\main.cpp.obj -c C:\Dev\Luau++\source\main.cpp
 
 CMakeFiles/Luau++.dir/source/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Luau++.dir/source/main.cpp.i"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Dev\Luau++\source\main.cpp > CMakeFiles\Luau++.dir\source\main.cpp.i
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Dev\Luau++\source\main.cpp > CMakeFiles\Luau++.dir\source\main.cpp.i
 
 CMakeFiles/Luau++.dir/source/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Luau++.dir/source/main.cpp.s"
-	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Dev\Luau++\source\main.cpp -o CMakeFiles\Luau++.dir\source\main.cpp.s
+	C:\msys64\ucrt64\bin\clang++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Dev\Luau++\source\main.cpp -o CMakeFiles\Luau++.dir\source\main.cpp.s
 
 # Object files for target Luau++
 Luau_______OBJECTS = \
+"CMakeFiles/Luau++.dir/source/local-host.cpp.obj" \
 "CMakeFiles/Luau++.dir/source/main.cpp.obj"
 
 # External object files for target Luau++
 Luau_______EXTERNAL_OBJECTS =
 
+C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/source/local-host.cpp.obj
 C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/source/main.cpp.obj
 C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/build.make
+C:/Dev/Luau++/dist/bin/Luau++.exe: C:/msys64/ucrt64/lib/libzip.dll.a
+C:/Dev/Luau++/dist/bin/Luau++.exe: _deps/ixwebsocket-build/libixwebsocket.a
 C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/linkLibs.rsp
 C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/objects1.rsp
 C:/Dev/Luau++/dist/bin/Luau++.exe: CMakeFiles/Luau++.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Dev\Luau++\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable C:\Dev\Luau++\dist\bin\Luau++.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Dev\Luau++\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable C:\Dev\Luau++\dist\bin\Luau++.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\Luau++.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

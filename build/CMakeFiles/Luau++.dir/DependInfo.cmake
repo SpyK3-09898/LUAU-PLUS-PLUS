@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "C:/Dev/Luau++/source/local-host.cpp" "CMakeFiles/Luau++.dir/source/local-host.cpp.obj" "gcc" "CMakeFiles/Luau++.dir/source/local-host.cpp.obj.d"
   "C:/Dev/Luau++/source/main.cpp" "CMakeFiles/Luau++.dir/source/main.cpp.obj" "gcc" "CMakeFiles/Luau++.dir/source/main.cpp.obj.d"
   )
 
